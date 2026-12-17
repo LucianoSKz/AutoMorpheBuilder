@@ -6,25 +6,29 @@
       "name": "youtube",
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
-      "display_name": "YouTube"
+      "display_name": "YouTube",
+      "apkmirror_path": "google-inc/youtube"
     },
     "com.google.android.apps.youtube.music": {
       "name": "ytmusic",
       "repo": "MorpheApp/morphe-patches",
       "branch": "main",
-      "display_name": "YouTube Music"
+      "display_name": "YouTube Music",
+      "apkmirror_path": "google-inc/youtube-music"
     },
     "com.reddit.frontpage": {
       "name": "reddit",
       "repo": "MorpheApp/morphe-patches",
       "branch": "main",
-      "display_name": "Reddit"
+      "display_name": "Reddit",
+      "apkmirror_path": "redditinc/reddit"
     },
     "tv.twitch.android.app": {
       "name": "twitch",
       "repo": "jordanwoodson/lurk-morphe-patches",
       "branch": "main",
-      "display_name": "Twitch"
+      "display_name": "Twitch",
+      "apkmirror_path": "twitch-interactive-inc/twitch-live-streaming"
     },
     "com.brave.browser": {
       "name": "brave",
@@ -42,13 +46,15 @@
       "name": "oneoneoneone",
       "repo": "k4z3x0r/kazexor-patches",
       "branch": "main",
-      "display_name": "1.1.1.1"
+      "display_name": "1.1.1.1",
+      "apkmirror_path": "cloudflare/1-1-1-1-faster-safer-internet"
     },
     "ch.protonvpn.android": {
       "name": "protonvpn",
       "repo": "hxreborn/morphe-patches",
       "branch": "main",
-      "display_name": "Proton VPN"
+      "display_name": "Proton VPN",
+      "apkmirror_path": "proton-technologies-ag/protonvpn-secure-and-free-vpn"
     },
     "com.instagram.android": {
       "name": "instagram",
@@ -66,13 +72,15 @@
       "name": "tiktok",
       "repo": "SysAdminDoc/hushfeed",
       "branch": "main",
-      "display_name": "TikTok"
+      "display_name": "TikTok",
+      "apkmirror_path": "tiktok-pte-ltd/tik-tok-including-musical-ly"
     },
     "com.instagram.barcelona": {
       "name": "threads",
       "repo": "SysAdminDoc/HushThreads",
       "branch": "main",
-      "display_name": "Threads"
+      "display_name": "Threads",
+      "apkmirror_path": "instagram/threads-an-instagram-app"
     },
     "com.twitter.android": {
       "name": "newx",
@@ -90,13 +98,15 @@
       "name": "photos",
       "repo": "k4z3x0r/kazexor-patches",
       "branch": "main",
-      "display_name": "Google Photos"
+      "display_name": "Google Photos",
+      "apkmirror_path": "google-inc/photos"
     },
     "com.mixapplications.ventoy_app": {
       "name": "ventoy",
       "repo": "kiraio-moe/Lain-Patches",
       "branch": "main",
-      "display_name": "Ventoy"
+      "display_name": "Ventoy",
+      "apkmirror_path": "mixapplications/ventoy-unofficial"
     },
     "com.fillobotto.mp3tagger": {
       "name": "tag-editor",
