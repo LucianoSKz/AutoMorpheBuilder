@@ -35,14 +35,16 @@
       "repo": "dh6k/morphe-patches",
       "branch": "main",
       "display_name": "Brave",
-      "apkmirror_path": "brave-software/brave-browser"
+      "apkmirror_path": "brave-software/brave-browser",
+      "pin_version": "1.101.66"
     },
     "com.brave.browser_nightly": {
       "name": "brave-nightly",
       "repo": "dh6k/morphe-patches",
       "branch": "main",
       "display_name": "Brave Nightly",
-      "apkmirror_path": "brave-software/brave-browser-nightly"
+      "apkmirror_path": "brave-software/brave-browser-nightly",
+      "pin_version": "1.103.50"
     },
     "com.cloudflare.onedotonedotonedotone": {
       "name": "oneoneoneone",
