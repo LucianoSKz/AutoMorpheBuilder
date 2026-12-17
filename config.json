@@ -34,13 +34,15 @@
       "name": "brave",
       "repo": "dh6k/morphe-patches",
       "branch": "main",
-      "display_name": "Brave"
+      "display_name": "Brave",
+      "apkmirror_path": "brave-software/brave-browser"
     },
     "com.brave.browser_nightly": {
       "name": "brave-nightly",
       "repo": "dh6k/morphe-patches",
       "branch": "main",
-      "display_name": "Brave Nightly"
+      "display_name": "Brave Nightly",
+      "apkmirror_path": "brave-software/brave-browser-nightly"
     },
     "com.cloudflare.onedotonedotonedotone": {
       "name": "oneoneoneone",
