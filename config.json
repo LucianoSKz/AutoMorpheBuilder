@@ -6,51 +6,127 @@
       "name": "youtube",
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
-      "apkmirror_path": "google-inc/youtube",
       "display_name": "YouTube"
     },
     "com.google.android.apps.youtube.music": {
       "name": "ytmusic",
       "repo": "MorpheApp/morphe-patches",
       "branch": "main",
-      "apkmirror_path": "google-inc/youtube-music",
       "display_name": "YouTube Music"
     },
     "com.reddit.frontpage": {
       "name": "reddit",
       "repo": "MorpheApp/morphe-patches",
       "branch": "main",
-      "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
-    },
-    "com.sofascore.results": {
-      "name": "sofascore",
-      "repo": "heval99/Heval-Morphe-Patches",
-      "branch": "main",
-      "apkmirror_path": "sofascore/soccer-scores-and-sports-livescore-sofascore",
-      "display_name": "Sofascore"
     },
     "tv.twitch.android.app": {
       "name": "twitch",
       "repo": "jordanwoodson/lurk-morphe-patches",
       "branch": "main",
-      "apkmirror_path": "twitch-interactive-inc/twitch-live-streaming",
       "display_name": "Twitch"
     },
-    "com.kevinforeman.nzb360": {
-      "name": "nzb360",
-      "repo": "rushiranpise/morphe-patches",
+    "com.brave.browser": {
+      "name": "brave",
+      "repo": "dh6k/morphe-patches",
       "branch": "main",
-      "apkmirror_path": "kevin-foreman/nzb360",
-      "pin_patch_tag": "v1.18.3",
-      "display_name": "NZB360"
+      "display_name": "Brave"
     },
-    "com.flightradar24free": {
-      "name": "flightradar24",
+    "com.brave.browser_nightly": {
+      "name": "brave-nightly",
+      "repo": "dh6k/morphe-patches",
+      "branch": "main",
+      "display_name": "Brave Nightly"
+    },
+    "com.cloudflare.onedotonedotonedotone": {
+      "name": "oneoneoneone",
+      "repo": "k4z3x0r/kazexor-patches",
+      "branch": "main",
+      "display_name": "1.1.1.1"
+    },
+    "ch.protonvpn.android": {
+      "name": "protonvpn",
+      "repo": "hxreborn/morphe-patches",
+      "branch": "main",
+      "display_name": "Proton VPN"
+    },
+    "com.instagram.android": {
+      "name": "instagram",
+      "repo": "SysAdminDoc/HushGram",
+      "branch": "main",
+      "display_name": "Instagram"
+    },
+    "com.facebook.katana": {
+      "name": "facebook",
+      "repo": "SysAdminDoc/Hushfacebook",
+      "branch": "main",
+      "display_name": "Facebook"
+    },
+    "com.zhiliaoapp.musically": {
+      "name": "tiktok",
+      "repo": "SysAdminDoc/hushfeed",
+      "branch": "main",
+      "display_name": "TikTok"
+    },
+    "com.instagram.barcelona": {
+      "name": "threads",
+      "repo": "SysAdminDoc/HushThreads",
+      "branch": "main",
+      "display_name": "Threads"
+    },
+    "com.twitter.android": {
+      "name": "newx",
+      "repo": "crimera/piko",
+      "branch": "main",
+      "display_name": "NewX"
+    },
+    "org.telegram.plus": {
+      "name": "plusmessenger",
+      "repo": "gomelbelarus/plusmessenger-morphe-patches",
+      "branch": "main",
+      "display_name": "Plus Messenger"
+    },
+    "com.google.android.apps.photos": {
+      "name": "photos",
+      "repo": "k4z3x0r/kazexor-patches",
+      "branch": "main",
+      "display_name": "Google Photos"
+    },
+    "com.mixapplications.ventoy_app": {
+      "name": "ventoy",
+      "repo": "kiraio-moe/Lain-Patches",
+      "branch": "main",
+      "display_name": "Ventoy"
+    },
+    "com.fillobotto.mp3tagger": {
+      "name": "tag-editor",
+      "repo": "heval99/Heval-Morphe-Patches",
+      "branch": "main",
+      "display_name": "Automatic Tag Editor"
+    },
+    "com.esuper.file.explorer": {
+      "name": "super-file",
       "repo": "rushiranpise/morphe-patches",
       "branch": "main",
-      "apkmirror_path": "flightradar24-ab/flightradar24-flight-tracker-2",
-      "display_name": "Flightradar24"
+      "display_name": "Super File"
+    },
+    "org.zwanoo.android.speedtest": {
+      "name": "speedtest",
+      "repo": "rushiranpise/morphe-patches",
+      "branch": "main",
+      "display_name": "Speedtest"
+    },
+    "ru.zdevs.zarchiver": {
+      "name": "zarchiver",
+      "repo": "hxreborn/morphe-patches",
+      "branch": "main",
+      "display_name": "ZArchiver"
+    },
+    "eu.darken.sdmse": {
+      "name": "sdmaid-se",
+      "repo": "rushiranpise/morphe-patches",
+      "branch": "main",
+      "display_name": "SD Maid SE"
     }
   },
   "cli": {
