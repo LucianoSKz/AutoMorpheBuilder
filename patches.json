@@ -1200,7 +1200,7 @@
       "Support external downloader": true
     }
   },
-  "gomelbelarus/plusmessenger-morphe-patches": {
+  "LucianoSKz/plusmessenger-morphe-patches": {
     "org.telegram.plus": {
       "01 Signature Killer": true,
       "02 Anti-delete": true,
@@ -1218,8 +1218,10 @@
   },
   "kiraio-moe/Lain-Patches": {
     "com.mixapplications.ventoy_app": {
+      "Change Google Maps API Key": false,
       "Change package name": false,
       "Disable Pairip license check": false,
+      "Enable Premium": true,
       "Hide app icon": false,
       "Override certificate pinning": false,
       "Spoof Install Source": false
