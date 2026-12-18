@@ -96,7 +96,8 @@
       "name": "plusmessenger",
       "repo": "gomelbelarus/plusmessenger-morphe-patches",
       "branch": "main",
-      "display_name": "Plus Messenger"
+      "display_name": "Plus Messenger",
+      "apkmirror_path": "rafalense/plus-messenger"
     },
     "com.google.android.apps.photos": {
       "name": "photos",
@@ -110,7 +111,8 @@
       "repo": "kiraio-moe/Lain-Patches",
       "branch": "main",
       "display_name": "Ventoy",
-      "apkmirror_path": "mixapplications/ventoy-unofficial"
+      "apkmirror_path": "mixapplications/ventoy-unofficial",
+      "pin_patch_tag": "v1.4.0-dev.3"
     },
     "com.fillobotto.mp3tagger": {
       "name": "tag-editor",
@@ -147,5 +149,18 @@
     "repo": "MorpheApp/morphe-desktop",
     "branch": "main"
   },
-  "download_urls": {}
+  "download_urls": {
+    "com.google.android.youtube": {
+      "21.35.448": "https://github.com/LucianoSKz/AutoMorpheBuilder/releases/download/raw-inputs/com.google.android.youtube-21.35.448-arm64.apkm"
+    },
+    "com.cloudflare.onedotonedotonedotone": {
+      "6.38.12": "https://github.com/LucianoSKz/AutoMorpheBuilder/releases/download/raw-inputs/com.cloudflare.onedotonedotonedotone-6.38.12.apkm"
+    },
+    "org.telegram.plus": {
+      "13.4.6.1": "https://github.com/LucianoSKz/AutoMorpheBuilder/releases/download/raw-inputs/org.telegram.plus-13.4.6.1-arm64.apkm"
+    },
+    "com.mixapplications.ventoy_app": {
+      "10.2.3 (1.1.16)": "https://github.com/LucianoSKz/AutoMorpheBuilder/releases/download/raw-inputs/com.mixapplications.ventoy_app-10.2.3-1.1.16-arm64.apkm"
+    }
+  }
 }

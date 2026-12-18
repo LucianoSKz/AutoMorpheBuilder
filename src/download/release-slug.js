@@ -24,6 +24,8 @@
  * Pure: no I/O. The caller passes the hrefs found on the page.
  */
 
+const { versionToSlug } = require('./url');
+
 const PRE_RELEASE_SUFFIX = /(?:-(?:rc|beta|alpha)\d*)?$/;
 
 /**
@@ -74,7 +76,7 @@ function inferReleaseUrl(hrefs, apkmirrorPath, version) {
   }
   if (!counts.size) return null;
   const [prefix] = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
-  return `https://www.apkmirror.com${base}${prefix}-${String(version).replace(/\./g, '-')}-release/`;
+  return `https://www.apkmirror.com${base}${prefix}-${versionToSlug(version)}-release/`;
 }
 
 module.exports = { inferReleaseUrl, releaseNamePrefix };

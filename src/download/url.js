@@ -28,9 +28,14 @@
  * Slug is derived from the last path component of apkmirrorPath.
  * e.g. "google-inc/youtube" + "20.44.38" → ".../youtube-20-44-38-release/"
  */
+function versionToSlug(version) {
+  return String(version).trim().replace(/[.\s]+/g, '-')
+    .replace(/[()]/g, '').replace(/-+/g, '-').replace(/^-|-$/g, '');
+}
+
 function buildReleasePageUrl(apkmirrorPath, version) {
   const slug = apkmirrorPath.split('/').pop();
-  const versionSlug = version.replace(/\./g, '-');
+  const versionSlug = versionToSlug(version);
   return `https://www.apkmirror.com/apk/${apkmirrorPath}/${slug}-${versionSlug}-release/`;
 }
 
@@ -49,14 +54,15 @@ function buildReleasePageUrl(apkmirrorPath, version) {
  * candidate sequence.
  */
 function apkmirrorReleaseTailCandidates(version) {
-  const tails = [`-${version.replace(/\./g, '-')}-release/`];
+  const base = versionToSlug(version);
+  const tails = [`-${base}-release/`];
   for (let i = 0; i <= 9; i += 1) {
-    tails.push(`-${version.replace(/\./g, '-')}-rc${i}-release/`);
+    tails.push(`-${base}-rc${i}-release/`);
   }
-  tails.push(`-${version.replace(/\./g, '-')}-beta-release/`);
-  tails.push(`-${version.replace(/\./g, '-')}-beta1-release/`);
-  tails.push(`-${version.replace(/\./g, '-')}-alpha-release/`);
-  tails.push(`-${version.replace(/\./g, '-')}-alpha1-release/`);
+  tails.push(`-${base}-beta-release/`);
+  tails.push(`-${base}-beta1-release/`);
+  tails.push(`-${base}-alpha-release/`);
+  tails.push(`-${base}-alpha1-release/`);
   return tails;
 }
 
@@ -94,4 +100,5 @@ module.exports = {
   buildReleasePageUrl,
   apkmirrorReleaseTailCandidates,
   apkMirrorAuthHeader,
+  versionToSlug,
 };

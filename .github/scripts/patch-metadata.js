@@ -3,7 +3,7 @@ const { compareVersionsDesc } = require('./build-plan');
 
 // Text grammar from morphe-desktop 2.0.0 ListPatchesCommand, exercised
 // against captured upstream output. Never recover a partially parsed list.
-const VERSION = /^[0-9]+(?:\.[0-9]+)+(?:[-+][A-Za-z0-9][A-Za-z0-9._+-]*)?$/;
+const VERSION = /^[0-9]+(?:\.[0-9]+)+(?:[-+][A-Za-z0-9][A-Za-z0-9._+-]*)?(?: \([0-9]+(?:\.[0-9]+)+\))?$/;
 function parseListPatches(stdout) {
   const lines = stdout.replace(/\r\n/g, '\n').split('\n');
   if (/^INFO: Morphe data root: .+ \(JAR-adjacent\)$/.test(lines[0])) lines.shift();
