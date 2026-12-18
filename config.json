@@ -94,10 +94,11 @@
     },
     "org.telegram.plus": {
       "name": "plusmessenger",
-      "repo": "gomelbelarus/plusmessenger-morphe-patches",
+      "repo": "LucianoSKz/plusmessenger-morphe-patches",
       "branch": "main",
       "display_name": "Plus Messenger",
-      "apkmirror_path": "rafalense/plus-messenger"
+      "apkmirror_path": "rafalense/plus-messenger",
+      "pin_patch_tag": "v2.8.3"
     },
     "com.google.android.apps.photos": {
       "name": "photos",
